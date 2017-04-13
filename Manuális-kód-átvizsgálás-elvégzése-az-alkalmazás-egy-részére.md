@@ -1,1 +1,1 @@
-A statikus analízis eszköz futtatása és jelzett hibák javítása után a commitolt kódot átvizsgáltuk és ahol szükséges kommenteltük, hogy miért volt szüséges a javítás.
+A statikus analízis eszköz futtatása és jelzett hibák javítása után a commitolt kódot átvizsgáltuk és ahol szükséges kommenteltük, hogy miért volt szükséges a javítás.
