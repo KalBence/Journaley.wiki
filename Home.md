@@ -1,4 +1,4 @@
-Welcome to the Kiskutyák wiki!
+Welcome to the kiskutyák wiki!
 
 ## 1. feladat:
 [CI beüzemelése, ha még nincs (AppVeyor)](https://github.com/KalBence/Journaley/wiki/CI-be%C3%BCzemel%C3%A9se)
