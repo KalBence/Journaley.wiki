@@ -5,6 +5,9 @@
 
 _Feladat elvégzése során_: Első próbálkozásra a Travis CI-t kezdtük el, de ott a Mono build nem működött, ezért váltottunk Apveyor-ra.
 
+
+**A Build log:**
+
 >
 [00:00:00] Build started
 
