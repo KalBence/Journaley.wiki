@@ -11,4 +11,6 @@ VS Code Analyzer-en kívűl a SonarQube -ot is használtuk.
 
 ![](http://i.imgur.com/rtDXOUe.png)
 
+![](http://i.imgur.com/Vj8rQxI.png)
+
 Néhány hiba javítása után commitoltuk a projectet és újra futtattuk az AppVeyort ami ismét sikeresen lefutott.
