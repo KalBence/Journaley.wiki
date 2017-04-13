@@ -8,15 +8,16 @@ _Feladat elvégzése során_: Első próbálkozásra a Travis CI-t kezdtük el, 
 >
 [00:00:00] Build started
 
-
-
-
-
 [00:00:00] git clone -q --branch=develop https://github.com/KalBence/Journaley.git C:\projects\journaley
+
 [00:00:21] git checkout -qf c0b3b76742ed6bbe4af52ca36ba75e38811391a9
+
 [00:00:21] nuget restore
+
 [00:00:23] MSBuild auto-detection: using msbuild version '14.0' from 'C:\Program Files (x86)\MSBuild\14.0\bin'.
+
 [00:00:24] Restoring NuGet package DeltaCompressionDotNet.1.0.0.
+
 [00:00:24] Restoring NuGet package MarkdownDeep.NET.1.5.0.
 [00:00:24] Restoring NuGet package Splat.1.6.2.
 [00:00:24] Restoring NuGet package squirrel.windows.0.99.2.
