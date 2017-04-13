@@ -9,6 +9,6 @@ A javításokat feltöltjük, ezután pedig egy build következik.
 **SonarQube használata:**
 VS Code Analyzer-en kívűl a SonarQube -ot is használtuk.
 
-![](http://imgur.com/rtDXOUe)
+![](http://i.imgur.com/rtDXOUe.png)
 
 Néhány hiba javítása után commitoltuk a projectet és újra futtattuk az AppVeyort ami ismét sikeresen lefutott.
