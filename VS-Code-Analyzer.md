@@ -5,3 +5,5 @@ A javításokat feltöltjük, ezután pedig egy build következik.
 
 
 ![](http://i.imgur.com/SazBNNT.png)
+
+Néhány hiba javítása után commitoltuk a projectet és újra futtattuk az AppVeyort ami ismét sikeresen lefutott.
