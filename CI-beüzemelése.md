@@ -6,7 +6,7 @@
 _Feladat elvégzése során_: Első próbálkozásra a Travis CI-t kezdtük el, de ott a Mono build nem működött, ezért váltottunk Apveyor-ra.
 
 
-
+`
 [00:00:00] Build started
 [00:00:00] git clone -q --branch=develop https://github.com/KalBence/Journaley.git C:\projects\journaley
 [00:00:21] git checkout -qf c0b3b76742ed6bbe4af52ca36ba75e38811391a9
@@ -76,3 +76,4 @@ _Feladat elvégzése során_: Első próbálkozásra a Travis CI-t kezdtük el, 
 [00:00:26]     6 package(s) to packages.config projects
 [00:00:26] Discovering tests...OK
 [00:00:26] Build success
+`
