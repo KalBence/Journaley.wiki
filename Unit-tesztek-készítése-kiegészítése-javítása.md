@@ -13,11 +13,8 @@ namespace Journaley.Test
     {
         [TestMethod()]
         public void PListRealConstructor()
-        {
-            decimal value = 5;
-
+        {   decimal value = 5;
             PListReal pListReal = new PListReal(value);
-
             Assert.AreEqual(pListReal.Value, value);
         }
 
