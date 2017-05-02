@@ -11,6 +11,7 @@ Ebből látszik, hogy blockokra vetítve **15%**-a lefedett a programnak.
 A kódlefedettséget megnéztük az OpenCover segítségével is, ezután az innen érkező adatokat a ReportGenerator-ral fogyasztható tartalommá alakítottuk.
 A teljes mappa a tesztekről itt érhető el: https://drive.google.com/drive/folders/0BxWzvEfSXRS7VWo3cUxJQ3NUUFU?usp=sharing
 
+file:///X:/Asztal/coverage/index.htm
 ![](http://i.imgur.com/4zOaZ6p.png)
 Ez egy részlet az index fájlból, a kódlefedettség bekarikázva látható.
 
