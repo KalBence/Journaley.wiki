@@ -6,23 +6,23 @@ Ezeket a teszteket megvizsgáltuk, a hibásaknál megpróbáltuk javítani a hib
 
 # Saját tesztek / meglévők javítása
 
-``namespace Journaley.Test``
- ``{``
- ``    [TestClass()]``
- ``    public class JournaleyPListTest``
- ``    {``
- ``        [TestMethod()]``
- ``        public void InitPListReal()``
- ``        {``
- ``            decimal value = 5;``
- ````
- ``            PListReal pListReal = new PListReal(value);``
- ````
- ``            Assert.AreEqual(pListReal.Value, value);``
- ````
- ``        }``
- ``    }``
- ``}``
+`namespace Journaley.Test`
+ `+{`
+ `+    [TestClass()]`
+ `+    public class JournaleyPListTest`
+ `+    {`
+ `+        [TestMethod()]`
+ `+        public void InitPListReal()`
+ `+        {`
+ `+            decimal value = 5;`
+ `+`
+ `+            PListReal pListReal = new PListReal(value);`
+ `+`
+ `+            Assert.AreEqual(pListReal.Value, value);`
+ `+`
+ `+        }`
+ `+    }`
+ `+}`
 
 Egy új teszt, a PListReal() függvény tesztelésére.
 Ezzel a teszttel a lefedettség is nőtt.
