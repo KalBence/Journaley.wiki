@@ -1,6 +1,6 @@
 # Kiindulás, beépített tesztek
 A projekt **kezdeti tesztjei** az alábbi módon alakultak:
-![](http://imgur.com/aMv8LR4)
+![](http://i.imgur.com/aMv8LR4.png)
 
 Ezeket a teszteket megvizsgáltuk, a hibásaknál megpróbáltuk javítani a hibát vagy a tesztet.
 
