@@ -18,3 +18,7 @@ Ez egy részlet az index fájlból, a kódlefedettség bekarikázva látható.
 Az alábbi képen a Entry osztály lefedettségére láthatunk egy kiragadott részletet.
 
 # Kódlefedettség növelése
+
+![](http://i.imgur.com/5DRz24y.png)
+Ezen a képen az látszik, hogy a PListReal() függvényre írt teszt, azt eredményezte, hogy annak a résznek 100% lett a legedettsége.
+Ez az egész projektre tekintve azt jelenti, hogy 0.07%-al nőtt a lefedettség :)
