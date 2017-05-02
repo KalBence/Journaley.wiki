@@ -14,4 +14,7 @@ A teljes mappa a tesztekről itt érhető el: https://drive.google.com/drive/fol
 ![](http://i.imgur.com/4zOaZ6p.png)
 Ez egy részlet az index fájlból, a kódlefedettség bekarikázva látható.
 
+![](http://i.imgur.com/OtRpwey.png)
+Az alábbi képen a Entry osztály lefedettségére láthatunk egy kiragadott részletet.
+
 # Kódlefedettség növelése
