@@ -22,3 +22,8 @@ Az alábbi képen a Entry osztály lefedettségére láthatunk egy kiragadott r�
 ![](http://i.imgur.com/5DRz24y.png)
 Ezen a képen az látszik, hogy a PListReal() függvényre írt teszt, azt eredményezte, hogy annak a résznek 100% lett a legedettsége.
 Ez az egész projektre tekintve azt jelenti, hogy 0.07%-al nőtt a lefedettség :)
+
+***
+
+![](http://i.imgur.com/UlVb5cH.png)
+Ezzen látható a ExtractFirsLineTest hozzáadása utánai lefedetség. Látható, hogy a Journaley.Core.Utilities lefedettsége 30.43%-ról  80.87%-ra növekedett. A teljes kódon pedig 0.94% a növekedés
