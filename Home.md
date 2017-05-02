@@ -13,5 +13,3 @@ Welcome to the kiskutyák wiki!
 [Unit tesztelés](https://github.com/KalBence/Journaley/wiki/Unit-tesztek-k%C3%A9sz%C3%ADt%C3%A9se)
 
 [Tesztek kódlefedettségének mérése](https://github.com/KalBence/Journaley/wiki/Tesztek-k%C3%B3dlefedetts%C3%A9g%C3%A9nek-m%C3%A9r%C3%A9se-%C3%A9s-ez-alapj%C3%A1n-tesztk%C3%A9szlet-b%C5%91v%C3%ADt%C3%A9se)
-
-[UI tesztek készítése](https://github.com/KalBence/Journaley/wiki/UI-tesztek-k%C3%A9sz%C3%ADt%C3%A9se-(Sikuli))
