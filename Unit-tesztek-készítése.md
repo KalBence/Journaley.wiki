@@ -18,6 +18,7 @@ Az Unit jó néhány extra tesztelési feaure-t ad. Ezekközül a TestCase-t pr�
 ![asd](http://i.imgur.com/iRGX2ce.png)
 
 És a teszt eredménye a Test Explorer-ben:
+
 ![asd](http://i.imgur.com/wi0KfmR.png)
 
 Látható, hogy a ToStringTest() metódusnál megjelenik az, hogy a teszt milyen bemeneti paraméterekkel futott le.
