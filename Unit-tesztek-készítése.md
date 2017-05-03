@@ -3,7 +3,9 @@
 Alapvetően a projektben megtalálható egy Journaley class library, ami tartalmaz jó néhány megírt tesztet. Ezek a tesztek lényegében a legfontosabb funkciókat tesztelik, így kissé nehéz volt olyan függvényt találni, amit érdemes tesztelni, ezért előfordulthat, hogy helyenként 1-2 teszt általunk megírt teszt egy éles projektbe nem kerülne be, mert nincs rá szükség, de a célunk az volt, hogy kipróbáljuk a különböző tesztelési lehetőségeket, és hogy növeljük a kódlefedettséget.
 
 A projektben már megtalálható tesztek mindig a Microsoft.VisualStudio.TestTool.UnitTesting namespace Assert osztályát és annak metódusait használják. Ennek megfelelően mi is írtunk néhány olyan tesztet, amiben ezt használjuk. Például:
-![](http://imgur.com/iRGX2ce)ni a rendszernek, hogy teszt osztályról, illetve teszt metódusról van szó.
+KÉPPPPP az ExtractFirlineTest függvény fejlécéről és egyik metódusáról (1kép)
+
+Megjegyzés: A [TestClass()] és [TestMethod()] attribútomakkal kell jelezni a rendszernek, hogy teszt osztályról, illetve teszt metódusról van szó.
 
 A teszteket a Visual Studio-ban a Test fül alatt lehet lefuttatni. Az eredmények a Text Explorerben láthatóak:
 KÉP A TEST EXPLORERRŐL!!!!!!
@@ -13,9 +15,9 @@ Megjegyzés: A projektben lévő tesztek egy része nem sikeres. Nem vizsgáltuk
 Utána néztünk néhány .Net-es tesztelési keretrendszernek, amelyek közül az nunit-ot ki is próbáltuk. Az nunit egy olyan teszt keretrendszer, ami a JUnit-ból nőtte ki magát. Nyílt forráskodú, egy élő közösség van mögötte. Nuget package-ként importálható egy projektbe. Fontos, hogy nem csak az NUnit package-t kell letölteni, hanem egy adapter is kell hozzá (szintén nuget package), amivel megtekinthetőek a teszt eredmények. Az NUnit-hoz készült egy GUI, amit nem sikerült beüzemelni, illetve létezik konzolos felülete, de mivel a Visual Studio-ba jól integrálódik, így a test explorer-be is megjelennek a teszt eredmények, így mi is ezt használtuk.
 
 Az Unit jó néhány extra tesztelési feaure-t ad. Ezekközül a TestCase-t próbáltuk ki, ami lehetőséget biztosít arra, hogy ugyanazt a teszt függvényt különböző paraméterekkel (tesztelési esetekkel) futtassuk le. A függvény:
-KÉPPPP
+KÉPPPP A SELECTIONAREA TESZT OSZTÁLYRÓl!!!!!!!!!!!!!!4
 
 És a teszt eredménye a Test Explorer-ben:
-KÉÉPPP
+KÉÉPPP A TEST EXPLORER-RŐL!!!!!!!!!!!!!
 
 
