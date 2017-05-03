@@ -15,13 +15,14 @@ Megjegyzés: A projektben lévő tesztek egy része nem sikeres. Nem vizsgáltuk
 Utána néztünk néhány .Net-es tesztelési keretrendszernek, amelyek közül az nunit-ot ki is próbáltuk. Az nunit egy olyan teszt keretrendszer, ami a JUnit-ból nőtte ki magát. Nyílt forráskodú, egy élő közösség van mögötte. Nuget package-ként importálható egy projektbe. Fontos, hogy nem csak az NUnit package-t kell letölteni, hanem egy adapter is kell hozzá (szintén nuget package), amivel megtekinthetőek a teszt eredmények. Az NUnit-hoz készült egy GUI, amit nem sikerült beüzemelni, illetve létezik konzolos felülete, de mivel a Visual Studio-ba jól integrálódik, így a test explorer-be is megjelennek a teszt eredmények, így mi is ezt használtuk.
 
 Az Unit jó néhány extra tesztelési feaure-t ad. Ezekközül a TestCase-t próbáltuk ki, ami lehetőséget biztosít arra, hogy ugyanazt a teszt függvényt különböző paraméterekkel (tesztelési esetekkel) futtassuk le. A függvény:
-KÉPPPP A SELECTIONAREA TESZT OSZTÁLYRÓl!!!!!!!!!!!!!!4
+![asd](http://i.imgur.com/iRGX2ce.png)
 
 És a teszt eredménye a Test Explorer-ben:
-KÉÉPPP A TEST EXPLORER-RŐL!!!!!!!!!!!!!
+![asd](http://i.imgur.com/wi0KfmR.png)
+
+Látható, hogy a ToStringTest() metódusnál megjelenik az, hogy a teszt milyen bemeneti paraméterekkel futott le.
 
 
-![asd](http://i.imgur.com/iRGX2ce.png)
 
 
 
