@@ -1,4 +1,4 @@
-Unit tesztek készítése
+# Unit tesztek készítése
 
 Alapvetően a projektben megtalálható egy Journaley class library, ami tartalmaz jó néhány megírt tesztet. Ezek a tesztek lényegében a legfontosabb funkciókat tesztelik, így kissé nehéz volt olyan függvényt találni, amit érdemes tesztelni, ezért előfordulthat, hogy helyenként 1-2 teszt általunk megírt teszt egy éles projektbe nem kerülne be, mert nincs rá szükség, de a célunk az volt, hogy kipróbáljuk a különböző tesztelési lehetőségeket, és hogy növeljük a kódlefedettséget.
 
