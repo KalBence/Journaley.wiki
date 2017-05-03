@@ -21,3 +21,7 @@ KÉPPPP A SELECTIONAREA TESZT OSZTÁLYRÓl!!!!!!!!!!!!!!4
 KÉÉPPP A TEST EXPLORER-RŐL!!!!!!!!!!!!!
 
 
+![asd](http://i.imgur.com/iRGX2ce.png)
+
+
+
