@@ -26,7 +26,9 @@ Az Unit jó néhány extra tesztelési feaure-t ad. Ezekközül a TestCase-t pr�
 
 Látható, hogy a ToStringTest() metódusnál megjelenik az, hogy a teszt milyen bemeneti paraméterekkel futott le.
 
+Moq:
 
+A moq jelenleg az egyik legkényelmesebb, legtöbbet használt és ajánlott, aktívan fejlesztett mock keretrendszer. Nuget package-ként kell behúzni egy projektbe. Erősen típusos, Fluent API-s szintaktikával használható.
 
 
 
